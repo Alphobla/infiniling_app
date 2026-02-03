@@ -1,0 +1,16 @@
+.env
+.env.local
+.env.*.local
+.vscode
+venv/
+**/__pycache__/
+venv_wsl/
+.claude/
+build/
+dist/
+node_modules
+wsl_venv/
+.claude/
+package-lock.json
+package.json
+.worktrees/
